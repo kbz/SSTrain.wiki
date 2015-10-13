@@ -23,7 +23,7 @@ fields:
 * timing: the time at which the note should be hit
 * type: the type of the note (1: normal, 2: hold)
 * startPos: the spawn position, (1-5) (unused)
-* endPos: the end position (1-5) (unused)
+* endPos: the end position (1-5)
 * status: the kind of note (0: no-swipe, 1:swipe-left, 2:swipe-right)
 * sync: flag which indicates whether two or more notes are played at the same time
 * groupId: if notes are swipes, they can be grouped together by the groupId
