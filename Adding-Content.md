@@ -2,7 +2,7 @@ Whenever you receive a set of beatmap files (.json) and music files (.mp3/ogg/wa
 
 place the .json files under:
 
-_sstrain/datafiles_
+_sstrain/beatmaps_
 
 and the music files under
 
