@@ -32,7 +32,7 @@ In this screen, you can set various attributes from the game.
 
 Pressing the back button will cancel your changes and take you back  to the main menu. Tapping 'Save and Return' button will save/apply your settings and take you back to the Main Menu screen.
 
-#[Play/プレイ](http://i3.minus.com/ixYOWLMa9tjC6.png)
+#[Play/プレイ](http://i1.minus.com/iZBXf7aL5nJ9Z.png)
 
 In this screen you can select the song you wish to play.
 Buttons:
@@ -40,7 +40,7 @@ Buttons:
 * Next - This will take you into the actual game screen
 * Back - This will take you back into the Main Menu (selected song is preserved)
 
-#[Song Screen](http://i2.minus.com/i1SmM4SbI2nRZ.png)
+#[Song Screen](http://i4.minus.com/igmJafxXbEYi0.png)
 
 This is the main part of the game. It consists of 4 elements:
 
