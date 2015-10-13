@@ -8,9 +8,9 @@ If the folder doesn't exist, it will be created. (note that this folder won't be
 
 Folder Structure:
 
-    `/sstrain`
-    `/sstrain/beatmaps`
-    `/sstrain/soundfiles`
+    /sstrain
+    /sstrain/beatmaps
+    /sstrain/soundfiles
 
 In the `beatmaps` folder, you should place the json files.
 In the `soundfiles` folder you should place your song/music file (supported formats are MP3, OGG and WAV - however, the use of MP3 music files is strongly encouraged)
