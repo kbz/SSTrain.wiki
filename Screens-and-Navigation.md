@@ -49,7 +49,7 @@ This is the main part of the game. It consists of 4 elements:
 * The tap zones (5)
 * The combo/accuracy popups
 * The accuracy bar (based on osu!'s) used to keep track of your accuracy overall
-* The Notes. (they spawn from the center and head towards the tap zones)
+* The Notes. (they spawn from one of the 5 source spots on the top and then head towards the tap zones)
 
 As soon as you enter this screen, you'll be greeted by a 'Tap to begin!' message.
 
