@@ -1,5 +1,20 @@
 I've tweaked the format since SIF Train into something more simple.
 
+### First Block: metadata
+valid fields:
+
+* songName: the name of the song, UTF-8 encoded
+* songFile: the name of the music file (may or not be present in the soundfiles folder) without extension
+* composer: self-explanatory
+* lyricist: self-explanatory
+* id: required - must  be a unique number, It's encouraged to use numbers above 100000 to avoid conflicts with the files from my [other repo](https://github.com/kbz/SSTrainBeatmapRepo)
+* difficultyName: the name of the difficulty
+* difficulty: the difficulty rating (in stars)
+* attribute: the attribute of the song (0: TUTORIAL, 1:Cute, 2: Cool, 3: Passion, 4: All) 
+* bpm: the bpm of the song
+* duration: the duration of the song (if a soundfile isn't present, this value will indicate the end of the song. I recommend setting this value to the time of the last note + 5 seconds)
+
+### Second Block: notes
 Sample:
 
     {
