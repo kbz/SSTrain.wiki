@@ -28,5 +28,5 @@ In general, one shouldn't need to change the input offset unless their device is
 The sweet spot is easy to identify:
 
 * Your average accuracy should be close to 0.
-* In average, you have more perfects and less goods/bads
+* In average, you have more perfects and less nice/bads
 * Your unstable rating should get lower and lower
