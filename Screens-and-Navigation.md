@@ -26,11 +26,13 @@ In this screen, you can set various attributes from the game.
 * Disabled - There will be no sync at all.
 
 ## Other
-* Path to beatmaps **This is fixed** (note below)
+* Path to beatmaps **This is fixed** (note below*)
 * Sorting Mode - specifies which sorting mode will be used for the songs in the song selection screen (tap to change)
 * Reload Beatmaps 
 
 Pressing the back button will cancel your changes and take you back  to the main menu. Tapping 'Save and Return' button will save/apply your settings and take you back to the Main Menu screen.
+
+It is possible to save your beatmap files and have them located in a different folder if you create a link between sstrain and the location of your folder. Keep in mind that the folder structure must be the same. [reference](https://www.reddit.com/r/SchoolIdolFestival/comments/3nc85e/guide_lack_of_storage_space_to_play_llsif/)
 
 #[Play/プレイ](http://i1.minus.com/iZBXf7aL5nJ9Z.png)
 
