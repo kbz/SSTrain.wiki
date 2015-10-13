@@ -6,11 +6,11 @@ This guide assumes you have windows installed in your PC.
 
 3. Start up BlueStacks and run SS Train, go to the settings screen and write down the `Path to Beatmaps` where the app expects the beatmaps.
 
-4. Copy the beatmaps over to `<your local Documents folder>/beatmaps` (this can be deleted afterwards)
+4. Copy the beatmaps over to `<your local Documents folder>/sstrain` (this can be deleted afterwards)
 
 5. In BlueStacks, start up the Root Explorer (installed in step 1)
 
-6. Navigate to `sdcard/windows/Documents/beatmaps` copy/move all the files to the path the app specified.
+6. Navigate to `sdcard/windows/Documents/sstrain` copy/move all the files to the path the app specified.
 
 7. Restart the app and it should load the beatmaps now.
 
