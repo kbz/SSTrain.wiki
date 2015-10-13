@@ -2,7 +2,7 @@ I've tweaked the format since SIF Train into something more simple.
 
 Sample:
 
-{
+`{
   "metadata":{
     "songName":"TUTORIAL",
     "songFile":"song_0",
@@ -86,4 +86,4 @@ Sample:
       "groupId":0,
       "nextNoteId":0,
       "prevNoteId":0
-    }]
+    }]`
