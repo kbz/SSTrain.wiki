@@ -15,7 +15,7 @@ Folder Structure:
 In the `beatmaps` folder, you should place the json files.
 In the `soundfiles` folder you should place your song/music file (supported formats are MP3, OGG and WAV - however, the use of MP3 music files is strongly encouraged)
 
-Place the .json files into the datafiles folder and the song/music file into the `soundfiles` folder.
+Place the .json files into the `beatmaps` folder and the song/music file into the `soundfiles` folder.
 
 Either restart the application or go into `Settings > Other > Reload Beatmaps!`
 
