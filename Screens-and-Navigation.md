@@ -17,15 +17,9 @@ In this screen, you can set various attributes from the game.
 ## Timing Settings
 * Global Offset (-1000 to +1000 ms)
 * Input offset (-250 to +250 ms)
-* Sync Mode (detailed below)
 * Approach Rate (0-10) - detailed below
 * Overall Difficulty (0-10) - detailed below
-
-### Sync Mode
-* Default - The one the application currently uses, shouldn't be changed unless you experience performance issues
-* Constant Sync - sync will be constantly updated based on the current position of the song.
-* Initial Sync - the game will attempt to sync in the first 500 ms of a song or 500 ms after the song was unpaused.
-* Disabled - There will be no sync at all.
+* Sync Mode (detailed below)
 
 ### Approach Rate (AR) and Overall Difficulty (OD)
 
@@ -48,6 +42,11 @@ In SSTrain terms:
 | AR - Nice |199.5|189.5|179.5|169.5|159.5|149.5|139.5|129.5|119.5|109.5|99.5|
 | AR - Bad |249.5|237.5|225.5|213.5|201.5|189.5|177.5|165.5|153.5|141.5|129.5|
 
+### Sync Mode
+* Default - The one the application currently uses, shouldn't be changed unless you experience performance issues
+* Constant Sync - sync will be constantly updated based on the current position of the song.
+* Initial Sync - the game will attempt to sync in the first 500 ms of a song or 500 ms after the song was unpaused.
+* Disabled - There will be no sync at all.
 
 ## Other
 * Path to beatmaps **This is fixed** (note below*)
