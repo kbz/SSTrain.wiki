@@ -29,15 +29,15 @@ In this screen, you can set various attributes from the game.
 
 ### Approach Rate (AR) and Overall Difficulty (OD)
 
-From the osu! wiki:
+From the [osu! wiki](http://osu.ppy.sh/wiki/Approach_rate):
 > The Approach Rate is a number (from 0 to 10) that indicates how long circles stay on the screen, from the moment they appear until the time to click on them. Higher approach rates mean that circles will be shown for a shorter period of time, giving you less reaction time to plan ahead when to click on them. Inversely, lower approach rates mean that circles will be shown on the screen for a longer time. This gives gives you more time to react to each circle, but can result in an excessive number of circles on the screen if the AR is too low.
 
-From the osu! wiki:
+From the [osu! wiki](http://osu.ppy.sh/wiki/Overall_difficulty):
 >The Overall Difficulty is a number (from 0 to 10) that indicates how difficult it is to achieve high accuracy. Since accuracy is important for gaining HP, overall difficulty indirectly influences how hard it is to pass a map. Higher overall difficulties mean a smaller window of time in which one must hit a circle, both in general and terms of getting a 300. Spinners must also be spun more in order to fill up the gauge in time. Note that in some cases, raising the OD can make previously possible spinners impossible.
 
 In SSTrain terms:
 
-* AR determines the time which a note will travel from their spawn spot to the hit zone
+* AR determines the time required for a note to travel from their spawn spot to the hit zone
 * OD determines how hard it is to achieve a 'perfect' hit
 
 | - | 0 | 1 | 2 | 3| 4| 5| 6| 7| 8| 9| 10|
@@ -52,6 +52,7 @@ In SSTrain terms:
 ## Other
 * Path to beatmaps **This is fixed** (note below*)
 * Sorting Mode - specifies which sorting mode will be used for the songs in the song selection screen (tap to change)
+* Sorting Order - ascending / descending
 * Reload Beatmaps 
 
 Pressing the back button will cancel your changes and take you back  to the main menu. Tapping 'Save and Return' button will save/apply your settings and take you back to the Main Menu screen.
