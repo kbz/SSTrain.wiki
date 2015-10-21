@@ -20,4 +20,4 @@ A: Yes, absolutely. However, you're pretty much on your own as there's no sharin
 
 ### Q: My phone is running low on internal memory, can I put the beatmaps/sound files in an external folder?
 
-A: Yes, if you're running the app on a rooted device. It is possible to use a symbolic link to the folder (more info [here](http://dorple.tumblr.com/post/116739541987/freeing-up-an-android-phones-internal-disk-space))
+A: Yes, if you're running the app on android. It should be possible to create a symbolic link to the folder (more info [here](http://dorple.tumblr.com/post/116739541987/freeing-up-an-android-phones-internal-disk-space))
