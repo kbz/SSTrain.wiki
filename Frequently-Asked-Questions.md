@@ -1,0 +1,23 @@
+### Q: Where can I find the beatmaps?
+
+A: Check [my other repo](https://github.com/kbz/SSTrainBeatmapRepo/wiki/Using%20the%20Files) and be sure to follow the instructions.
+
+### Q: Where can I find the sound files?
+
+A: I can't include any soundfiles along with the beatmaps as that would potentially violate copyrights. However, as a hint, you should be able to find them on nyaa.
+
+### Q: The timing is way off, how can I fix it?
+
+A: Please, check [this page](https://github.com/kbz/SSTrain/wiki/Offset%20Configuration) on the wiki.
+
+### Q: What is AR/OD?
+
+A: Please check [the detailed explanation](https://github.com/kbz/SSTrain/wiki/Screens-and-Navigation#approach-rate-ar-and-overall-difficulty-od) on the wiki.
+
+### Q: Can I make my own maps?
+
+A: Yes, absolutely. However, you're pretty much on your own as there's no sharing community and I don't really plan on starting one.
+
+### Q: My phone is running low on internal memory, can I put the beatmaps/sound files in an external folder?
+
+A: Yes, if you're running the app on a rooted device. It is possible to use a symbolic link to the folder (more info [here](http://dorple.tumblr.com/post/116739541987/freeing-up-an-android-phones-internal-disk-space))
