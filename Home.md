@@ -27,4 +27,4 @@ You can download sample beatmaps from my other repository, please refer to [the 
 
 
 ## About soundfiles:
-I won't include any soundfiles along with the beatmaps as that would potentially violate copyrights. However, as a hint, you should be able to find them on nyaa.
+I won't include any soundfiles along with the beatmaps as that would potentially violate copyrights. However, as a hint, you should be able to find them on nyaa. If you obtain files in .wav or .ogg format, the game may behave unexpectedly, convert them to mp3's first. Keep in mind that the game doesn't use the full version of the songs.
