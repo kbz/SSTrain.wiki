@@ -24,3 +24,7 @@ You can actually run this app on bluestacks, but getting the beatmaps in place c
 ## Sample Beatmaps
 
 You can download sample beatmaps from my other repository, please refer to [the other wiki](https://github.com/kbz/SSTrainBeatmapRepo/wiki/Using%20the%20Files)
+
+
+## About soundfiles:
+I won't include any soundfiles along with the beatmaps as that would potentially violate copyrights. However, as a hint, you should be able to find them on nyaa.
