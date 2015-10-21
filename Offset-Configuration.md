@@ -6,7 +6,7 @@ In order to enjoy of a good sync, you'll need to determine 2 different factors t
 ### Procedure
 
 1. Go to `Settings>Timing Settings` and set both offsets to 0ms
-2. Go to `Settings>Volume Settings` and enable hit sounds, reduce the volume of the song to about 75 and set the feedback volume to 100
+2. Go to `Settings>Volume Settings` and enable hint sounds, reduce the volume of the song to about 75 and set the feedback volume to 100
 3. Save and Return.
 4. `Play` > select any beatmap you usually play
 5. Tap the screen and let the notes start popping.
