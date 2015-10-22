@@ -1,3 +1,7 @@
+### Q: Hi, I just downloaded the app but I can't do anything?
+
+A: Thanks for downloading, please read [this page](Initial-Setup) and follow the instructions.
+
 ### Q: Where can I find the beatmaps?
 
 A: Check [my other repo](https://github.com/kbz/SSTrainBeatmapRepo/wiki/Using%20the%20Files) and be sure to follow the instructions.
