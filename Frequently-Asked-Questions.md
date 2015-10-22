@@ -25,3 +25,7 @@ A: Yes, absolutely. However, you're pretty much on your own as there's no sharin
 ### Q: My phone is running low on internal memory, can I put the beatmaps/sound files in an external folder?
 
 A: Yes, if you're running the app on android. It should be possible to create a symbolic link to the folder (more info [here](http://dorple.tumblr.com/post/116739541987/freeing-up-an-android-phones-internal-disk-space))
+
+### Q: Can I pause / retry?
+
+A: Yes, bring up the system buttons by swiping in from the edge and press the `back` key once to pause and twice to exit. In the results screen you can press `retry` to try again.
