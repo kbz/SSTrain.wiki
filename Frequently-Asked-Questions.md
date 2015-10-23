@@ -8,7 +8,7 @@ A: Check [my other repo](https://github.com/kbz/SSTrainBeatmapRepo/wiki/Using%20
 
 ### Q: Where can I find the sound files?
 
-A: I can't include any soundfiles along with the beatmaps as that would potentially violate copyrights. However, as a hint, you should be able to find them on nyaa.
+A: I can't include any soundfiles along with the beatmaps as that would potentially violate copyrights. However, thanks to the anons at 4ch, you can obtain them from your game install (no root required on droid), check [this guide](https://github.com/kbz/SSTrain/wiki/Extracting-Soundfiles)
 
 ### Q: The timing is way off, how can I fix it?
 
