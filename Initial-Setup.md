@@ -4,7 +4,7 @@ When you first open the app, you should check in [Settings/Other](http://i2.minu
 
 * Path to beatmaps: `/storage/emulated/0/sstrain`
 
-If the folder doesn't exist, it will be created. (note that this folder won't be deleted on uninstall) Verify the folder was created by browsing your phone file system using a file manager (browse from your phone rather than from a PC)
+If the folder doesn't exist, it will be created. (note that this folder won't be deleted on uninstall). Verify the folder was created by browsing your device's file system using a file manager (browse from your device rather than from a PC)
 
 Folder Structure:
 
