@@ -10,3 +10,6 @@
 
 ### Decoding the guide:
 The guide is encoded in base64, decode it by copy/pasting the contents into a [base64 decoder](https://www.base64decode.org/). Repeat the procedure for the result until you get actual text.
+
+### DISCLAIMER
+I will not provide assistance to any questions regarding this guide. If you can't follow the instructions, you're on your own.
