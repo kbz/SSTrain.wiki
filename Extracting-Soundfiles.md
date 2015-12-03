@@ -1,6 +1,8 @@
 ### Requirements:
 [The guide](http://pastie.org/pastes/10498791/text?key=kk6ruzw1yuvadqjzprbm4a)
 
+* Note that the folder structure may have changed during an update, the path to the assets is now: `Android/data/jp.co.ban...BNEI0242/files` 
+
 ### Procedure:
 
 1. Decode the guide
