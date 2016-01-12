@@ -1,3 +1,7 @@
+### Q: I just upgraded my Android device to 6.X and the app keeps crashing, please help!
+
+A: Hi, as of Android 6.0 some of the permissions used by the app are considered "dangerous" and must be explicitly enabled by the user. You'll need to enable read/write to storage permissions from your system settings (`System Settings > Apps > SSTrain > Permissions`)
+
 ### Q: Hi, I just downloaded the app but I can't do anything?
 
 A: Thanks for downloading, please read [this page](Initial-Setup) and follow the instructions.
